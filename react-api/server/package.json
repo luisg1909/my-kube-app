@@ -1,0 +1,16 @@
+{
+  "name": "react-api-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.11.3",
+    "path-to-regexp": "^8.1.0"
+  }
+}
